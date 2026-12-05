@@ -102,10 +102,10 @@ Use **Network Watcher → IP flow verify** with the DB VM selected, direction **
 
 ## 👩🏾‍💻 Author
 
-**Fanta Amouzougan**
+**Pablo Molina Chemali**
 
 - GitHub: [github.com/pablomolinachemali](https://github.com/pablomolinachemali)
-- 
+  
 ## References
 
 - [Microsoft Learn · Azure network security groups and default rules](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
