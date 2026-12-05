@@ -1,6 +1,9 @@
 # Lab 02 · Building a Secure 2-Tier Web Application in Azure
 
-**Pablo Molina Chemali**
+**Azure Virtual Network - Subnets - Linux Virtual Machines - Network Security Groups**
+
+### Watch me build this lab!
+🎬 [Watch the video walkthrough on Loom](https://www.loom.com/share/1f158e01ee7149438cac5809e58c48a1)
 
 I built the Azure network for a two-tier web application using two Ubuntu virtual machines. I placed the web VM on a subnet with a public entry point and the database VM on a separate subnet with only a private IP. I used the web VM as the place to test connectivity to the back end.
 
@@ -97,8 +100,16 @@ Use **Network Watcher → IP flow verify** with the DB VM selected, direction **
 - **An unexpected source passes the rule check.** Inspect the DB NIC’s effective security rules. Check for a broad allow rule with a lower priority number than the custom deny.
 - **Clean up.** Review the contents of `rg-lab02-[yourname]`. Once you have saved any evidence and confirmed that the group contains only lab resources, delete the resource group and verify that it disappears.
 
+## 👩🏾‍💻 Author
+
+**Fanta Amouzougan**
+
+- GitHub: [github.com/pablomolinachemali](https://github.com/pablomolinachemali)
+- 
 ## References
 
 - [Microsoft Learn · Azure network security groups and default rules](https://learn.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview)
 - [Microsoft Learn · Network Watcher IP flow verify](https://learn.microsoft.com/en-us/azure/network-watcher/ip-flow-verify-overview)
 - [Canonical · Ubuntu security maintenance schedule](https://ubuntu.com/security/esm)
+
+
